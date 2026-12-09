@@ -18,7 +18,7 @@
 
         <junit.version>5.11.4</junit.version>
 
-        <sonar.projectKey>maven-jenkin</sonar.projectKey>
+        <sonar.projectKey>sonar</sonar.projectKey>
         <sonar.projectName>sonar-maven</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
